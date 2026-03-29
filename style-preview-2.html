@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Style 2 - Minimal & Clean</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #FAFAFA;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Inter', sans-serif;
+      padding: 20px;
+    }
+    .label {
+      position: fixed;
+      top: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(0,0,0,0.7);
+      color: white;
+      padding: 8px 20px;
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: 1px;
+    }
+    .card {
+      background: white;
+      border-radius: 16px;
+      padding: 48px;
+      max-width: 520px;
+      width: 100%;
+      box-shadow: 0 2px 20px rgba(0,0,0,0.06);
+      border: 1px solid #EBEBEB;
+    }
+    .progress-bar {
+      height: 3px;
+      background: #F0F0F0;
+      border-radius: 3px;
+      margin-bottom: 40px;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 60%;
+      background: #111;
+      border-radius: 3px;
+    }
+    .step {
+      font-size: 12px;
+      font-weight: 500;
+      color: #999;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: 24px;
+      font-weight: 600;
+      color: #111;
+      line-height: 1.4;
+      margin-bottom: 36px;
+    }
+    .option {
+      border: 1.5px solid #E8E8E8;
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin-bottom: 10px;
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: 400;
+      color: #333;
+      transition: all 0.12s;
+    }
+    .option:hover { border-color: #111; color: #111; }
+    .option.selected { border-color: #111; background: #F8F8F8; font-weight: 500; }
+    .option-row { display: flex; align-items: center; justify-content: space-between; }
+    .check { width: 18px; height: 18px; border-radius: 50%; border: 1.5px solid #DDD; display: flex; align-items: center; justify-content: center; font-size: 11px; }
+    .option.selected .check { background: #111; border-color: #111; color: white; }
+    .btn {
+      width: 100%;
+      padding: 16px;
+      background: #111;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 15px;
+      font-family: 'Inter', sans-serif;
+      font-weight: 500;
+      cursor: pointer;
+      margin-top: 16px;
+      letter-spacing: 0.3px;
+    }
+    .btn:hover { background: #333; }
+  </style>
+</head>
+<body>
+  <div class="label">STYLE 2 — Minimal & Clean</div>
+  <div class="card">
+    <div class="progress-bar"><div class="progress-fill"></div></div>
+    <div class="step">Question 3 of 5</div>
+    <h1>Pick your favorite movie night vibe</h1>
+    <div class="option selected">
+      <div class="option-row">
+        <span>Action-packed blockbuster</span>
+        <div class="check">✓</div>
+      </div>
+    </div>
+    <div class="option">
+      <div class="option-row">
+        <span>Cozy rom-com with snacks</span>
+        <div class="check"></div>
+      </div>
+    </div>
+    <div class="option">
+      <div class="option-row">
+        <span>Indie film nobody's heard of</span>
+        <div class="check"></div>
+      </div>
+    </div>
+    <div class="option">
+      <div class="option-row">
+        <span>Whatever my friends want to watch</span>
+        <div class="check"></div>
+      </div>
+    </div>
+    <button class="btn">Continue</button>
+  </div>
+</body>
+</html>

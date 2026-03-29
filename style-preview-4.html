@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Style 4 - Warm & Cozy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #F5EFE6;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Lato', sans-serif;
+      padding: 20px;
+    }
+    .label {
+      position: fixed;
+      top: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(0,0,0,0.5);
+      color: white;
+      padding: 8px 20px;
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+    .card {
+      background: #FFFDF8;
+      border-radius: 24px;
+      padding: 44px;
+      max-width: 520px;
+      width: 100%;
+      box-shadow: 0 8px 40px rgba(139, 90, 43, 0.12);
+      border: 1px solid #EDE0CF;
+    }
+    .progress {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 36px;
+      align-items: center;
+    }
+    .dot {
+      height: 8px;
+      width: 8px;
+      border-radius: 50%;
+      background: #E8D5BC;
+    }
+    .dot.active { background: #8B5A2B; width: 24px; border-radius: 8px; }
+    .dot.done { background: #C4956A; }
+    .step-text {
+      font-size: 12px;
+      color: #C4956A;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 26px;
+      font-weight: 600;
+      color: #3D2B1F;
+      line-height: 1.4;
+      margin-bottom: 28px;
+    }
+    .option {
+      border: 1.5px solid #EDE0CF;
+      border-radius: 14px;
+      padding: 16px 20px;
+      margin-bottom: 10px;
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: 400;
+      color: #5C3D2E;
+      transition: all 0.15s;
+      background: white;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .option:hover { border-color: #C4956A; background: #FDF6EE; }
+    .option.selected { border-color: #8B5A2B; background: #FDF6EE; font-weight: 700; color: #3D2B1F; }
+    .circle {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 1.5px solid #E8D5BC;
+      flex-shrink: 0;
+    }
+    .option.selected .circle {
+      background: #8B5A2B;
+      border-color: #8B5A2B;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='10' viewBox='0 0 12 10'%3E%3Cpath d='M1 5l3 3 7-7' stroke='white' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: center;
+    }
+    .btn {
+      width: 100%;
+      padding: 16px;
+      background: #8B5A2B;
+      color: #FFFDF8;
+      border: none;
+      border-radius: 14px;
+      font-size: 16px;
+      font-family: 'Lato', sans-serif;
+      font-weight: 700;
+      cursor: pointer;
+      margin-top: 16px;
+      letter-spacing: 0.5px;
+    }
+    .btn:hover { background: #6B4421; }
+    .coffee-icon { font-size: 32px; text-align: center; margin-bottom: 20px; }
+  </style>
+</head>
+<body>
+  <div class="label">STYLE 4 — Warm & Cozy</div>
+  <div class="card">
+    <div class="progress">
+      <div class="dot done"></div>
+      <div class="dot done"></div>
+      <div class="dot active"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+    </div>
+    <div class="coffee-icon">☕</div>
+    <div class="step-text">Question 3 of 5</div>
+    <h1>Pick your favorite movie night vibe</h1>
+    <div class="option selected">
+      <div class="circle"></div>
+      Action-packed blockbuster
+    </div>
+    <div class="option">
+      <div class="circle"></div>
+      Cozy rom-com with snacks
+    </div>
+    <div class="option">
+      <div class="circle"></div>
+      Indie film nobody's heard of
+    </div>
+    <div class="option">
+      <div class="circle"></div>
+      Whatever my friends want to watch
+    </div>
+    <button class="btn">Next Question</button>
+  </div>
+</body>
+</html>
